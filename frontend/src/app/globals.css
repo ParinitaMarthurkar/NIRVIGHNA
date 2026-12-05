@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+:root {
+  --bg-ivory: #F3F0E8;
+  --text-charcoal: #242820;
+  --accent-forest: #344B3C;
+  --accent-forest-hover: #2A3D31;
+  --accent-olive: #85866A;
+  --accent-orange: #C66A45;
+  --surface-sage: #DDE2D4;
+  --surface-white: #FFFFFF;
+  --border-subtle: rgba(36, 40, 32, 0.12);
+  --border-strong: rgba(36, 40, 32, 0.22);
+
+  --risk-low: #347A52;
+  --risk-suspicious: #C58A2C;
+  --risk-high: #C44942;
+  --risk-unverified: #777777;
+}
+
+@theme inline {
+  --color-ivory: var(--bg-ivory);
+  --color-charcoal: var(--text-charcoal);
+  --color-forest: var(--accent-forest);
+  --color-forest-hover: var(--accent-forest-hover);
+  --color-olive: var(--accent-olive);
+  --color-burnt: var(--accent-orange);
+  --color-sage: var(--surface-sage);
+  --color-surface: var(--surface-white);
+  --color-border-subtle: var(--border-subtle);
+  --color-border-strong: var(--border-strong);
+
+  --color-risk-low: var(--risk-low);
+  --color-risk-suspicious: var(--risk-suspicious);
+  --color-risk-high: var(--risk-high);
+  --color-risk-unverified: var(--risk-unverified);
+
+  --font-heading: var(--font-dm-sans), var(--font-noto-devanagari), var(--font-noto-kannada), system-ui, sans-serif;
+  --font-sans: var(--font-inter), var(--font-noto-devanagari), var(--font-noto-kannada), system-ui, sans-serif;
+}
+
+html {
+  background-color: var(--bg-ivory);
+  color: var(--text-charcoal);
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-ivory);
+  color: var(--text-charcoal);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  letter-spacing: normal;
+  color: var(--text-charcoal);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-forest);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
