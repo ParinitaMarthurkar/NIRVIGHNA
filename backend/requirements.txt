@@ -8,3 +8,4 @@ pillow==13.0.0
 pytest==9.2.0
 # Optional for QR decoding (requires native wheel download):
 # opencv-python-headless
+opencv-python-headless
